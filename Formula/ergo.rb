@@ -5,23 +5,23 @@
 class Ergo < Formula
   desc "Multi-repo VS Code workspace manager"
   homepage "https://github.com/juan7732/ergo"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/juan7732/ergo/releases/download/v0.2.0/ergo_0.2.0_darwin_amd64.tar.gz"
-      sha256 "959b19141075f5b0cc176d47762c87fb6566dd673657e1d12a4a04b6c86928d5"
+      url "https://github.com/juan7732/ergo/releases/download/v0.3.0/ergo_0.3.0_darwin_amd64.tar.gz"
+      sha256 "23ea25727b685d863c0aca7930416b2657aa6b4f904cea82d19a8af0dd87c9ac"
 
       define_method(:install) do
         bin.install "ergo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/juan7732/ergo/releases/download/v0.2.0/ergo_0.2.0_darwin_arm64.tar.gz"
-      sha256 "1ce938941732806c1189b8faf6454b222da8689b518d7324ed600b8224fcfc36"
+      url "https://github.com/juan7732/ergo/releases/download/v0.3.0/ergo_0.3.0_darwin_arm64.tar.gz"
+      sha256 "52f095c86bdfb20b06d6402077f6a535f61984d30f55b3ed38351549f993d311"
 
       define_method(:install) do
         bin.install "ergo"
@@ -31,15 +31,15 @@ class Ergo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juan7732/ergo/releases/download/v0.2.0/ergo_0.2.0_linux_amd64.tar.gz"
-      sha256 "0ca416403bc1227a00cfb259173cb9ae1299448730b8c1f5824db997a3b8b682"
+      url "https://github.com/juan7732/ergo/releases/download/v0.3.0/ergo_0.3.0_linux_amd64.tar.gz"
+      sha256 "00cdbd765a188c6cd8cb013b7577c05255d28e644c3893bf4af5fd84f9ef3ef0"
       define_method(:install) do
         bin.install "ergo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juan7732/ergo/releases/download/v0.2.0/ergo_0.2.0_linux_arm64.tar.gz"
-      sha256 "0234850ace801c12a083bd796ae49a9131d26b6b18fd9513c1806650fee94746"
+      url "https://github.com/juan7732/ergo/releases/download/v0.3.0/ergo_0.3.0_linux_arm64.tar.gz"
+      sha256 "5d2ae4f93965ea20edac915c648b9de7e3c82710e2193fa5b823b28b92cb8cbf"
       define_method(:install) do
         bin.install "ergo"
       end
