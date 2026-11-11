@@ -1,7 +1,24 @@
 # homebrew-tap
 
 Personal [Homebrew](https://brew.sh) tap for [`ergo`](https://github.com/juan7732/ergo),
-a multi-repo VS Code workspace manager.
+a multi-repo VS Code workspace manager, and for
+[SessionVisualizer](https://github.com/juan7732/claude-code-session-visualizer), a Mac app that keeps every Claude Code
+session and shows what happened in it.
+
+## SessionVisualizer
+
+```sh
+brew install --cask juan7732/tap/sessionvisualizer
+```
+
+Apple silicon Macs, macOS 14 or later. It installs the app (signed and notarised), puts its `skit` command in your
+terminal, and brings `llama.cpp` along for search by meaning. `brew uninstall --cask sessionvisualizer` removes the app
+and its background archiver and keeps the archive in `~/.sessionkit`; `--zap` deletes the archive too.
+
+The cask in [`Casks/sessionvisualizer.rb`](Casks/) is edited by hand at each release: the version and the checksum that
+`just client-app-notarize` prints.
+
+## ergo
 
 ## Install
 
