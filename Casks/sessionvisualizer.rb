@@ -1,6 +1,6 @@
 cask "sessionvisualizer" do
-  version "0.1.0"
-  sha256 "0aa6d307849eece2a64d4ba9ccf04495e298ada4fb8affef8def2cb2cff6680b"
+  version "0.1.1"
+  sha256 "8903a446daaac426b2c386aaf7122c65b77c99f1209a799df207e7203b07a965"
 
   url "https://github.com/juan7732/claude-code-session-visualizer/releases/download/v#{version}/SessionVisualizer-#{version}.zip"
   name "SessionVisualizer"
