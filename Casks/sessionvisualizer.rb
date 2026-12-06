@@ -1,10 +1,10 @@
 cask "sessionvisualizer" do
-  version "0.5.0"
-  sha256 "8a0489f4b60b84041ac4bb0d6505551bc45c6aa61f8ef8b7d2f7eae2127ec750"
+  version "0.6.0"
+  sha256 "24f41dad512721f43d609935ab7d1b5b089b21463a5e60aa74d77eb229838fa1"
 
   url "https://github.com/juan7732/claude-code-session-visualizer/releases/download/v#{version}/SessionVisualizer-#{version}.zip"
   name "SessionVisualizer"
-  desc "Keeps every Claude Code session and shows what happened in it"
+  desc "Keeps every Claude Code and Antigravity session and shows what happened in it"
   homepage "https://github.com/juan7732/claude-code-session-visualizer"
 
   livecheck do
